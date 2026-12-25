@@ -1,0 +1,31 @@
+.app-shell {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.app-content {
+  flex: 1 0 auto;
+}
+
+.vokentra-footer {
+  flex-shrink: 0;
+  background: #273b67;
+}
+
+.vokentra-footer a:focus-visible {
+  outline: 3px solid #fff;
+  outline-offset: 3px;
+}
+
+.vokentra-footer .btn-primary {
+  background-color: #1f6bf2;
+  border-color: #1f6bf2;
+}
+
+@media (max-width: 575.98px) {
+  .vokentra-footer .container {
+    padding-left: 1.25rem;
+    padding-right: 1.25rem;
+  }
+}
